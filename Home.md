@@ -1,0 +1,1 @@
+This Wiki contains the documentation for the single pipes.
